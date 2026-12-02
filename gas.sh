@@ -7,6 +7,8 @@
 # Created Apr 30th 2024
 # Revised Feb 24th 2026
 #
+# 改修予定
+# doPost() にする
 
 ########################################
 # Target UECS device
